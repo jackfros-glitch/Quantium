@@ -77,6 +77,7 @@ app.layout = html.Div(
     children=[
         html.H1(
             children="Sales Report",
+            id="header",
             style={
                 "textAlign": "center",
                 "color": colors["text"],
